@@ -1,7 +1,7 @@
 module immgen(opcode, instruction, immext);
 	input [6:0] opcode;
 	input [31:0] instruction;
-	output [31:0] immext;
+	output reg [31:0] immext;
 
 	always@(*)
 	begin

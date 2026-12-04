@@ -29,7 +29,7 @@ module top(clk, reset);
 
 	and_logic AND(.branch(branch_top), .zero(zero_top), .and_out(sel2_top));
 
-	mux2 adder_mux(.sel2(sel2_top), .a2(next_to_pc_top), .b2(sum_out_top), .mux2_out(pcin_top));\
+	mux2 adder_mux(.sel2(sel2_top), .a2(next_to_pc_top), .b2(sum_out_top), .mux2_out(pcin_top));
 
 	data_memory data_m(.clk(clk), .reset(reset), .memwrite(memwrite_top), .memread(memread_top), .read_address(address_top), .write_data(rd2_top), .memdata_out(memdata_top));
 

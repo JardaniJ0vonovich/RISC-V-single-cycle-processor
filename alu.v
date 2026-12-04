@@ -4,9 +4,9 @@ module alu(a, b, controlin, alu_result, zero);
 	output reg zero;
 	output reg [31:0] alu_result;
 
-	always @(control_in or a or b)
+	always @(controlin or a or b)
 	begin
-		case(control_in)
+		case(controlin)
 			4'b0000 : begin
 					zer0 <= 0;		
 					alu_result <= a & b;

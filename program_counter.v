@@ -1,7 +1,7 @@
 module program_counter(clk,reset,pc_in,pc_out);
 	input clk,reset;
 	input  [31:0] pc_in;
-	output [31:0] pc_out;
+	output reg [31:0] pc_out;
 
 	always@(posedge clk or posedge reset)
 	begin
