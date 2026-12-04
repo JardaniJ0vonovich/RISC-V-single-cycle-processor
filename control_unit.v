@@ -1,7 +1,7 @@
 module control_unit(instruction, branch, memread, memtoreg, aluop, memwrite, alusrc, regwrite);
 	input [6:0] instruction;
-	output branch, memread, memtoreg, memwrite, alusrc, regwrite; 
-	output [1:0] aluop;
+	output  reg branch, memread, memtoreg, memwrite, alusrc, regwrite; 
+	output reg [1:0] aluop;
 
 	always@(*)
 	begin
